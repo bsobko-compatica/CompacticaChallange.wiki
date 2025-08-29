@@ -33,8 +33,7 @@ Explore the parcels table with status filters.
 
 ## `Architecture.md`
 ## Architecture High-Level Overview
-![Architecture High-Level Overview](https://github.com/user-attachments/assets/141c6c0b-f604-4b13-b98f-a3a12452f2c9)
-
+![Architecture High-Level Overview](https://github.com/user-attachments/assets/ad6bd5cc-c855-44d5-a899-58a5a2ca6673)
 
 ### Key Principles
 * Multi-tenancy: tenants mapped to separate SQLite DB files; architecture allows migration to multi-tenant cloud DBs with minimal refactoring.
