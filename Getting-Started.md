@@ -33,12 +33,12 @@ Explore the parcels table with status filters.
 
 ## `Architecture.md`
 ## Architecture High-Level Overview
-<img width="2523" height="3840" alt="Untitled diagram _ Mermaid Chart-2025-08-29-153901" src="https://github.com/user-attachments/assets/141c6c0b-f604-4b13-b98f-a3a12452f2c9" />
+![Architecture High-Level Overview](https://github.com/user-attachments/assets/141c6c0b-f604-4b13-b98f-a3a12452f2c9)
 
 
 ### Key Principles
 * Multi-tenancy: tenants mapped to separate SQLite DB files; architecture allows migration to multi-tenant cloud DBs with minimal refactoring.
-* Versioning: implemented v1 API pattern – ready for future versions, ensures backward compatibility.
+* Versioning: implemented `v1` API pattern – ready for future versions, ensures backward compatibility.
 * Role-based access: prototype support for user roles.
 
 ### Cloud Extension
