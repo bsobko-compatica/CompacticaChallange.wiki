@@ -32,32 +32,9 @@ Explore the parcels table with status filters.
 ---
 
 ## `Architecture.md`
-```markdown
-# Architecture
+## Architecture High-Level Overview
+<img width="2523" height="3840" alt="Untitled diagram _ Mermaid Chart-2025-08-29-153901" src="https://github.com/user-attachments/assets/141c6c0b-f604-4b13-b98f-a3a12452f2c9" />
 
-## High-Level Overview
-
-```mermaid
-flowchart TD
-    subgraph Client
-        UI[Angular UI – Leaflet Heatmap + Table]
-    end
-    subgraph Backend
-        API[ASP.NET Core API]
-        DB[(SQLite Datasets per Tenant)]
-    end
-    subgraph Testing
-        UT[xUnit Unit Tests]
-        E2E[Playwright E2E Tests]
-        CI[GitHub Actions CI/CD]
-    end
-
-    UI --> API
-    API --> DB
-    UT --> API
-    E2E --> UI
-    CI --> UT
-    CI --> E2E
 
 ### Key Principles
 * Multi-tenancy: tenants mapped to separate SQLite DB files; architecture allows migration to multi-tenant cloud DBs with minimal refactoring.
