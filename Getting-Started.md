@@ -3,7 +3,7 @@
 Clone the repository:
 
 ```bash
-git clone https://github.com/<org>/<repo>.git
+git clone https://github.com/bsobko-compatica/CompacticaChallange.git
 cd CompacticaChallenge
 
 ### Backend (ASP.NET Core 7)
