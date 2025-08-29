@@ -32,11 +32,12 @@ Because the task was open-ended, I decided to **mirror your production stack** a
 - ✅ Role badge and versioning (v1, easily extendable)
 
 📸 
-<img width="2310" height="1734" alt="CleanShot 2025-08-29 at 12 38 17@2x" src="https://github.com/user-attachments/assets/e02fc9c1-2131-4000-8da1-f22f5f883aaf" />
+![CleanShot 2025-08-29 at 12 38 17@2x](https://github.com/user-attachments/assets/e02fc9c1-2131-4000-8da1-f22f5f883aaf)
 
-<img width="2312" height="1716" alt="CleanShot 2025-08-29 at 12 38 44@2x" src="https://github.com/user-attachments/assets/9e5c775a-267f-40d6-b52a-88f05d2174d6" />
+![CleanShot 2025-08-29 at 12 38 44@2x](https://github.com/user-attachments/assets/9e5c775a-267f-40d6-b52a-88f05d2174d6)
 
-<img width="2294" height="1718" alt="CleanShot 2025-08-29 at 12 39 21@2x" src="https://github.com/user-attachments/assets/1e808f08-55b6-4f48-8540-d2f43678296f" />
+![CleanShot 2025-08-29 at 12 39 21@2x](https://github.com/user-attachments/assets/1e808f08-55b6-4f48-8540-d2f43678296f)
 
-<img width="2302" height="1700" alt="CleanShot 2025-08-29 at 12 40 10@2x" src="https://github.com/user-attachments/assets/dc894da3-1ac1-449e-aa9c-d08e811654c9" />
-<img width="2284" height="1710" alt="CleanShot 2025-08-29 at 12 40 34@2x" src="https://github.com/user-attachments/assets/6c030658-1af3-4a7b-b627-6bcc2798f651" />
+![CleanShot 2025-08-29 at 12 40 10@2x](https://github.com/user-attachments/assets/dc894da3-1ac1-449e-aa9c-d08e811654c9)
+
+![CleanShot 2025-08-29 at 12 40 34@2x](https://github.com/user-attachments/assets/6c030658-1af3-4a7b-b627-6bcc2798f651)
