@@ -30,10 +30,37 @@ Explore the parcels table with status filters.
 
 
 ---
+```markdown
+# Architecture
 
-## `Architecture.md`
-## Architecture High-Level Overview
-![Architecture High-Level Overview](https://github.com/user-attachments/assets/ad6bd5cc-c855-44d5-a899-58a5a2ca6673)
+## High-Level Overview
+
+flowchart TD
+  %% --- Client ---
+  subgraph Client
+    UI[Angular UI — Leaflet Heatmap + Table]
+  end
+
+  %% --- Backend ---
+  subgraph Backend
+    API[ASP.NET Core API]
+    DB[(SQLite Datasets per Tenant)]
+  end
+
+  %% --- Testing ---
+  subgraph Testing
+    CI[GitHub Actions CI/CD]
+    UT[xUnit Unit Tests]
+    E2E[Playwright E2E Tests]
+  end
+
+  %% --- Flows ---
+  UI --> API
+  API --> DB
+  UT --> API
+  E2E --> UI
+  CI --> UT
+  CI --> E2E
 
 ### Key Principles
 * Multi-tenancy: tenants mapped to separate SQLite DB files; architecture allows migration to multi-tenant cloud DBs with minimal refactoring.
@@ -47,3 +74,7 @@ Explore the parcels table with status filters.
 * Configure DB-per-tenant via connection strings in KeyVault.
 * Add caching (Redis) to reduce DB load.
 * Use containerized deployments (Docker + Kubernetes).
+
+
+---
+
